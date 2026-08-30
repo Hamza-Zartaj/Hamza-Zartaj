@@ -62,15 +62,6 @@ AI-powered SaaS featuring public guest chats, real-time messaging, AI personas, 
 
 ---
 
-### 📝 AI Quiz System
-Faculty-requested assessment platform featuring AI question generation, timed quizzes, automatic grading, spreadsheet imports, public quiz links, and anti-cheat tracking.
-
-**Stack:** Next.js • React • TypeScript • Supabase • PostgreSQL • OpenAI API
-
-[Repository](https://github.com/Hamza-Zartaj/Quiz-system)
-
----
-
 ### 🌱 Plastic Free Babies
 Responsive frontend application developed from a client-provided Figma design with reusable React components, REST API integrations, routing, and interactive campaign functionality.
 
